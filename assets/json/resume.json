@@ -223,6 +223,112 @@
       "endDate": "2029-03-19"
     }
   ],
+  "teaching": [
+    {
+      "name": "Courses, 2026–27",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "IIT Delhi",
+      "startDate": "2026-07-01",
+      "endDate": "2027-06-30",
+      "highlights": [
+        "Probability and Statistics (MEL7102), Sem. I",
+        "Integer Programming (MEL7111), Sem. II (upcoming)",
+        "Industrial Engineering Laboratory (MCP261), with Prof. Amber Srivastava, Sem. II (upcoming)"
+      ]
+    },
+    {
+      "name": "Courses, 2025–26",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "IIT Delhi",
+      "startDate": "2025-07-01",
+      "endDate": "2026-06-30",
+      "highlights": [
+        "Mathematical Programming (MEL7101), Sem. I",
+        "Integer Programming (MEL7111), Sem. II",
+        "Operations Research Laboratory (MEP3027), with Prof. Amber Srivastava, Sem. II",
+        "Artificial Intelligence and Machine Learning (PGDEx–VLFM Module-3), with Prof. Amber Srivastava, Sem. II"
+      ]
+    },
+    {
+      "name": "Courses, 2024–25",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "IIT Delhi",
+      "startDate": "2024-07-01",
+      "endDate": "2025-06-30",
+      "highlights": [
+        "Introduction to Operations Research (MCL261), Sem. I",
+        "Machine Learning for Operations Research (MCL775, Special Topics in IE), with Prof. Amber Srivastava, Sem. II",
+        "Optimization (MCL758), with Prof. Amber Srivastava, Sem. II",
+        "Industrial Engineering Laboratory - I (MCP261), with Prof. Amber Srivastava, Sem. II",
+        "Artificial Intelligence and Machine Learning (PGDEx–VLFM Module-3), with Prof. Amber Srivastava, Sem. II"
+      ]
+    },
+    {
+      "name": "Courses, 2023–24",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "IIT Delhi",
+      "startDate": "2023-07-01",
+      "endDate": "2024-06-30",
+      "highlights": [
+        "Introduction to Operations Research (MCL261), Sem. I",
+        "Integer Programming (MCL865, Advanced Operations Research), Sem. II",
+        "Artificial Intelligence and Machine Learning (PGDEx–VLFM Module-3), with Profs. Amber Srivastava and Shaurya Shriyam"
+      ]
+    },
+    {
+      "name": "Courses, 2022–23",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "IIT Delhi",
+      "startDate": "2022-12-01",
+      "endDate": "2023-06-30",
+      "highlights": [
+        "Advanced Operations Research (MCL865), with Prof. Varun Ramamohan, Sem. II",
+        "Artificial Intelligence and Machine Learning (PGDEx–VLFM Module-3), with Profs. Shaurya Shriyam and Sagar Sarkar"
+      ]
+    },
+    {
+      "name": "Faculty Development Program on Python Programming",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "5 days, for 50 school teachers from Punjab, IIT Delhi; with Profs. Arpan Gupta and Kartikey Sharma",
+      "startDate": "2026-07-06",
+      "endDate": "2026-07-10",
+      "highlights": []
+    },
+    {
+      "name": "Workshop on Foundations of Optimization and Simulation",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "7 days, for about 80 officers and young professionals from CRIS, IIT Delhi; with Profs. Kartikey Sharma, Amber Srivastava, Varun Ramamohan and Pramesh Kumar",
+      "startDate": "2026-05-11",
+      "endDate": "2026-05-21",
+      "highlights": [
+        "Linear and Nonlinear Optimization, Integer Programming, Probability and Statistics, Discrete Event Systems Simulation"
+      ]
+    },
+    {
+      "name": "Continuing Education Program (CEP) course for CRIS",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "For 50 officers from CRIS, IIT Delhi; with Profs. Amber Srivastava and Shaurya Shriyam",
+      "startDate": "2024-03-06",
+      "endDate": "2024-03-12",
+      "highlights": []
+    },
+    {
+      "name": "Preconference workshop: Solving Mixed-Integer Nonlinear Optimization Problems with MINOTAUR",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "52nd Annual Convention of ORSI, IIM Ahmedabad; with Meenarli Sharma, Mustafa Vora and Prof. Ashutosh Mahajan",
+      "startDate": "2019-12-15",
+      "endDate": "2019-12-15",
+      "highlights": []
+    },
+    {
+      "name": "Preconference workshop: Mixed-integer nonlinear programming using MINOTAUR",
+      "url": "https://ppalkar.github.io/teaching/",
+      "summary": "51st Annual Convention of ORSI, IIT Bombay; with Meenarli Sharma and Prof. Ashutosh Mahajan",
+      "startDate": "2018-12-16",
+      "endDate": "2018-12-16",
+      "highlights": []
+    }
+  ],
   "volunteer": [
     {
       "name": "Reviewer",
